@@ -1,0 +1,146 @@
+# Banking Transaction Management System
+
+## Project Overview
+The **Banking Transaction Management System** is a database project developed using **MySQL**. It is designed to manage customer details, bank accounts, branch information, banking transactions and loan records.
+
+This project demonstrates database management concepts and SQL operations, including table creation, constraints, joins, subqueries, views, stored procedures, triggers and transaction management.
+
+## Student Details
+- **Name:** B.Nagaajay
+- **Student ID:** CGH4337
+- **Project Title:** Banking Transaction Management System
+- **Database:** MySQL
+
+## Objectives
+- Maintain customer information.
+- Manage savings and current bank accounts.
+- Store bank branch details.
+- Maintain deposit and withdrawal records.
+- Manage customer loan information.
+- Retrieve banking information using SQL queries.
+- Understand database relationships and transaction management.
+
+## Technologies Used
+- MySQL
+- SQL
+- MySQL Workbench
+
+## Database Tables
+
+The project contains five main tables:
+
+| Table Name | Description |
+|---|---|
+| Customer | Stores customer details |
+| Account | Stores bank account information |
+| Branch | Stores bank branch details |
+| Transactions | Stores deposit and withdrawal records |
+| Loan | Stores customer loan details |
+
+## Project Requirements
+
+The project covers the following 12 requirements:
+
+1. Requirement Analysis
+2. ER Diagram
+3. Database & Table Creation
+4. Primary Key & Foreign Key
+5. Constraints
+6. INSERT, UPDATE, DELETE
+7. SELECT Queries
+8. Joins & Subqueries
+9. Views
+10. Stored Procedures
+11. Triggers
+12. Transactions (COMMIT, ROLLBACK, SAVEPOINT)
+
+## Database Relationships
+
+- One customer can have multiple accounts.
+- One customer can have multiple loans.
+- One branch can have multiple accounts.
+- One account can have multiple transactions.
+
+## How to Execute the Project
+
+**Step 1:** Open MySQL Workbench.
+
+**Step 2:** Create the database.
+
+```sql
+CREATE DATABASE bankingdb;
+USE bankingdb;
+```
+
+**Step 3:** Create the five tables.
+
+**Step 4:** Insert sample records into all tables.
+
+**Step 5:** Execute SQL queries for INSERT, UPDATE, DELETE and SELECT.
+
+**Step 6:** Perform JOIN and SUBQUERY operations.
+
+**Step 7:** Create views, stored procedures and triggers.
+
+**Step 8:** Practice transaction management using COMMIT, ROLLBACK and SAVEPOINT.
+
+## Sample SQL Queries
+
+Display all customers:
+
+```sql
+SELECT * FROM Customer;
+```
+
+Display account details:
+
+```sql
+SELECT * FROM Account;
+```
+
+Display customer account information using JOIN:
+
+```sql
+SELECT c.customer_name, a.account_id, a.balance
+FROM Customer c
+INNER JOIN Account a
+ON c.customer_id = a.customer_id;
+```
+
+Find accounts with a balance greater than 30000:
+
+```sql
+SELECT * FROM Account
+WHERE balance > 30000;
+```
+
+## Key Features
+
+- Customer management
+- Bank account management
+- Branch management
+- Transaction record management
+- Loan management
+- Data integrity using constraints
+- Data retrieval using joins and subqueries
+- Reusable SQL operations using views and stored procedures
+- Data validation using triggers
+- Transaction control using COMMIT and ROLLBACK
+
+## Project Outcome
+
+This project provides practical knowledge of relational database management using MySQL. It demonstrates how banking-related information can be stored, managed and retrieved using SQL queries.
+
+It also improves understanding of database design, table relationships, data integrity and advanced SQL concepts.
+
+## Future Enhancements
+
+- Develop a Python-based banking application.
+- Add user authentication and authorization.
+- Implement a complete fund-transfer workflow.
+- Generate monthly transaction statements.
+- Add a web-based banking dashboard.
+
+## Conclusion
+
+The Banking Transaction Management System is an academic database project that demonstrates the practical implementation of MySQL concepts. It provides a foundation for understanding real-world database management systems.
